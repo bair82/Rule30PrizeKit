@@ -643,6 +643,9 @@ public import Ruliology.CellularAutomata.Rule30SecondReturnFamilies
 public import Ruliology.CellularAutomata.Rule30DefectRecurrence
 public import Ruliology.CellularAutomata.Rule30MultiEpochDefects
 public import Ruliology.CellularAutomata.Rule30DefectClusters
+public import Ruliology.CellularAutomata.Rule30MaskedAnchors
+public import Ruliology.CellularAutomata.Rule30East11Recurrence
+public import Ruliology.CellularAutomata.Rule30RenewableEasternObservation
 
 /-!
 # Rule 30 Prize: Lean snapshot
